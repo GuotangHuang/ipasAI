@@ -1,0 +1,3722 @@
+[
+ {
+  "id": "F01",
+  "order": 1,
+  "title": "四則運算、百分比與比例",
+  "kind": "地基",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [],
+  "covers": [
+   "四則運算與百分比",
+   "四則運算",
+   "單位換算",
+   "計數與比例",
+   "比例計算",
+   "乘法計數",
+   "百分比誤差",
+   "加權平均",
+   "詞頻計算",
+   "點擊率"
+  ],
+  "files": [],
+  "chapter_exam_total": 0
+ },
+ {
+  "id": "F02",
+  "order": 2,
+  "title": "平方、根號、絕對值、指數與對數",
+  "kind": "地基",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "F01"
+  ],
+  "covers": [
+   "加總與平方根",
+   "平方與絕對值",
+   "平方、絕對值、平方根",
+   "平方、絕對值、對數",
+   "絕對值與平方",
+   "對數與指數",
+   "對數",
+   "機率與對數",
+   "勝算與對數"
+  ],
+  "files": [],
+  "chapter_exam_total": 0
+ },
+ {
+  "id": "F03",
+  "order": 3,
+  "title": "集合、交集與聯集",
+  "kind": "地基",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [],
+  "covers": [
+   "集合與子集",
+   "面積交集與聯集"
+  ],
+  "files": [],
+  "chapter_exam_total": 0
+ },
+ {
+  "id": "F07",
+  "order": 4,
+  "title": "機率入門（獨立、條件、熵）",
+  "kind": "地基",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "F01",
+   "F02",
+   "F03"
+  ],
+  "covers": [
+   "機率",
+   "機率與比例",
+   "排列組合",
+   "獨立事件",
+   "聯合機率",
+   "獨立事件至少發生一次的機率",
+   "條件機率",
+   "條件機率的直覺",
+   "機率抽樣",
+   "熵的概念"
+  ],
+  "files": [],
+  "chapter_exam_total": 0
+ },
+ {
+  "id": "F04",
+  "order": 5,
+  "title": "資料的類型（類別、數值、順序）",
+  "kind": "地基",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [],
+  "covers": [
+   "離散與連續變數",
+   "類別與數值變數",
+   "類別、數值、時間變數",
+   "名目與順序資料",
+   "資料類型與來源",
+   "模型只能吃數值",
+   "高基數的概念"
+  ],
+  "files": [],
+  "chapter_exam_total": 0
+ },
+ {
+  "id": "F05",
+  "order": 6,
+  "title": "看懂座標圖、函數與直方圖",
+  "kind": "地基",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "F01",
+   "F04"
+  ],
+  "covers": [
+   "函數圖形",
+   "座標軸與比例尺",
+   "散佈圖",
+   "直方圖判讀",
+   "直方圖分箱",
+   "分箱",
+   "分布、比較、趨勢、關係的差別",
+   "三角函數 cos 的直覺",
+   "累積加總與積分的直覺",
+   "曲線下面積即機率",
+   "PSI 的分箱概念"
+  ],
+  "files": [],
+  "chapter_exam_total": 0
+ },
+ {
+  "id": "F10",
+  "order": 7,
+  "title": "迴歸入門（係數、殘差、羅吉斯）",
+  "kind": "地基",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "F02",
+   "F07",
+   "F05"
+  ],
+  "covers": [
+   "變數間的相關",
+   "標準差與共變異數",
+   "殘差",
+   "迴歸殘差",
+   "預測值與實際值",
+   "線性迴歸係數",
+   "線性迴歸與殘差",
+   "線性模型",
+   "特徵與預測值",
+   "基準值與平均預測",
+   "邊際貢獻的概念",
+   "平均與邊際效果",
+   "組內與組間變異",
+   "羅吉斯迴歸"
+  ],
+  "files": [],
+  "chapter_exam_total": 0
+ },
+ {
+  "id": "F08",
+  "order": 8,
+  "title": "期望值與隨機性",
+  "kind": "地基",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "F07"
+  ],
+  "covers": [
+   "期望值",
+   "期望值與變異數",
+   "NumPy 亂數",
+   "平均數與大數法則",
+   "隨機雜訊的概念",
+   "常態雜訊"
+  ],
+  "files": [],
+  "chapter_exam_total": 0
+ },
+ {
+  "id": "F09",
+  "order": 9,
+  "title": "母體、樣本與抽樣偏差",
+  "kind": "地基",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "F08"
+  ],
+  "covers": [
+   "母體與樣本的差別",
+   "抽樣",
+   "隨機抽樣",
+   "抽樣與樣本平均",
+   "隨機抽樣與偏差",
+   "抽樣偏差",
+   "有放回抽樣",
+   "樣本數的影響",
+   "獨立與成對樣本",
+   "自由度",
+   "標準誤",
+   "抽樣與彙總",
+   "人工抽檢",
+   "類別比例"
+  ],
+  "files": [],
+  "chapter_exam_total": 0
+ },
+ {
+  "id": "L22-01-1",
+  "order": 10,
+  "title": "集中趨勢與離散程度",
+  "kind": "考點",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "F02",
+   "F09"
+  ],
+  "covers": [],
+  "files": [
+   "book/L22/v0.3/ch01.md"
+  ],
+  "chapter_exam_total": 7
+ },
+ {
+  "id": "F06",
+  "order": 11,
+  "title": "排序、百分位數與四分位數",
+  "kind": "地基",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "F01"
+  ],
+  "covers": [
+   "排序與百分位數",
+   "四分位距",
+   "排名的概念"
+  ],
+  "files": [],
+  "chapter_exam_total": 0
+ },
+ {
+  "id": "L22-01-2",
+  "order": 12,
+  "title": "箱型圖與離群值",
+  "kind": "考點",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "F06"
+  ],
+  "covers": [],
+  "files": [
+   "book/L22/v0.3/ch01.md"
+  ],
+  "chapter_exam_total": 7
+ },
+ {
+  "id": "L22-04-2",
+  "order": 13,
+  "title": "缺失機制、插補與離群值處理",
+  "kind": "考點",
+  "need": [
+   "L21",
+   "L22"
+  ],
+  "prereqs": [
+   "F07",
+   "F10",
+   "L22-01-1",
+   "L22-01-2"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch08.md",
+   "book/L22/v0.3/ch04.md"
+  ],
+  "chapter_exam_total": 42
+ },
+ {
+  "id": "F11",
+  "order": 14,
+  "title": "向量與距離",
+  "kind": "地基",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "F02"
+  ],
+  "covers": [
+   "向量與維度",
+   "向量加法與長度",
+   "距離度量",
+   "歐氏距離",
+   "維度增加的影響",
+   "特徵數與樣本數的關係",
+   "KNN 鄰居概念",
+   "特徵向量串接",
+   "分隔超平面的直覺"
+  ],
+  "files": [],
+  "chapter_exam_total": 0
+ },
+ {
+  "id": "F19",
+  "order": 15,
+  "title": "機器學習是什麼（特徵、標籤、訓練、推論）",
+  "kind": "地基",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "F07",
+   "F04"
+  ],
+  "covers": [
+   "標籤與特徵",
+   "特徵與標籤",
+   "特徵與標籤的關係",
+   "分類與迴歸的差別",
+   "分類與迴歸",
+   "分類、迴歸、分群的差別",
+   "二元分類",
+   "多類別分類",
+   "多類別與多標籤的差別",
+   "標註資料的概念",
+   "標籤語意",
+   "基準線",
+   "訓練與推論流程",
+   "訓練資料與推論的差別",
+   "模型訓練與生成內容的差別",
+   "訓練資料的蒐集流程",
+   "訓練流程（前、中、後）",
+   "模型輸出機率",
+   "分類閾值",
+   "模型輸出的信心分數",
+   "模型輸出與投票",
+   "參數與超參數的差別",
+   "可解釋性與準確度的取捨",
+   "延遲、資料量、可解釋性的取捨",
+   "正負樣本配對",
+   "探索與利用的取捨",
+   "陽性與陰性的定義"
+  ],
+  "files": [],
+  "chapter_exam_total": 0
+ },
+ {
+  "id": "F20",
+  "order": 16,
+  "title": "訓練／驗證／測試集與過擬合",
+  "kind": "地基",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "F05",
+   "F19"
+  ],
+  "covers": [
+   "訓練集與測試集的切分",
+   "訓練集與測試集",
+   "訓練、驗證、測試集",
+   "訓練與測試集切分",
+   "訓練集的概念",
+   "過擬合",
+   "模型複雜度",
+   "訓練與驗證曲線",
+   "驗證損失曲線",
+   "損失曲線判讀",
+   "群組與時間相依性",
+   "樣本加權",
+   "群組比較",
+   "消融實驗的概念"
+  ],
+  "files": [],
+  "chapter_exam_total": 0
+ },
+ {
+  "id": "L23-05-1",
+  "order": 17,
+  "title": "決策樹、資訊增益與吉尼不純度",
+  "kind": "考點",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "F02",
+   "F07",
+   "F19"
+  ],
+  "covers": [],
+  "files": [
+   "book/L22/v0.3/ch08.md",
+   "book/L23/v0.3/ch05.md"
+  ],
+  "chapter_exam_total": 49
+ },
+ {
+  "id": "L22-04-4",
+  "order": 18,
+  "title": "類別編碼（Label、One-Hot、目標編碼）",
+  "kind": "考點",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "F04",
+   "L22-01-1",
+   "F11",
+   "F20",
+   "L23-05-1"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch08.md",
+   "book/L22/v0.3/ch04.md",
+   "book/L23/v0.3/ch07.md"
+  ],
+  "chapter_exam_total": 52
+ },
+ {
+  "id": "L22-07-1",
+  "order": 19,
+  "title": "特徵縮放（標準化、Min-Max、穩健）",
+  "kind": "考點",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "F04",
+   "L22-01-1",
+   "L22-01-2",
+   "F20",
+   "L23-05-1"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch08.md",
+   "book/L22/v0.3/ch07.md",
+   "book/L23/v0.3/ch07.md"
+  ],
+  "chapter_exam_total": 57
+ },
+ {
+  "id": "L23-04-1",
+  "order": 20,
+  "title": "五種學習範式",
+  "kind": "考點",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "F19"
+  ],
+  "covers": [],
+  "files": [
+   "book/L23/v0.3/ch04.md"
+  ],
+  "chapter_exam_total": 9
+ },
+ {
+  "id": "L23-08-1",
+  "order": 21,
+  "title": "模型選型（依限制條件）",
+  "kind": "考點",
+  "need": [
+   "L21",
+   "L23"
+  ],
+  "prereqs": [
+   "F19",
+   "L23-05-1",
+   "L23-04-1"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch08.md",
+   "book/L23/v0.3/ch08.md"
+  ],
+  "chapter_exam_total": 35
+ },
+ {
+  "id": "F12",
+  "order": 22,
+  "title": "矩陣入門",
+  "kind": "地基",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "F11"
+  ],
+  "covers": [
+   "列與欄",
+   "矩陣逐元素相乘再加總",
+   "線性變換的直覺",
+   "影像是像素矩陣與色彩通道",
+   "詞頻矩陣",
+   "NumPy 陣列形狀"
+  ],
+  "files": [],
+  "chapter_exam_total": 0
+ },
+ {
+  "id": "L23-02-1",
+  "order": 23,
+  "title": "內積與餘弦相似度",
+  "kind": "考點",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "F05",
+   "F11"
+  ],
+  "covers": [],
+  "files": [
+   "book/L23/v0.3/ch02.md"
+  ],
+  "chapter_exam_total": 8
+ },
+ {
+  "id": "L23-02-2",
+  "order": 24,
+  "title": "矩陣乘法與維度相容",
+  "kind": "考點",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "F12",
+   "L23-02-1"
+  ],
+  "covers": [],
+  "files": [
+   "book/L23/v0.3/ch02.md"
+  ],
+  "chapter_exam_total": 8
+ },
+ {
+  "id": "L23-02-3",
+  "order": 25,
+  "title": "特徵值、特徵向量與 SVD",
+  "kind": "考點",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "F12",
+   "L23-02-2"
+  ],
+  "covers": [],
+  "files": [
+   "book/L23/v0.3/ch02.md"
+  ],
+  "chapter_exam_total": 8
+ },
+ {
+  "id": "L23-02-4",
+  "order": 26,
+  "title": "PCA 降維、t-SNE 與多重共線性",
+  "kind": "考點",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "F10",
+   "L22-01-1",
+   "L22-07-1",
+   "L23-02-3"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch08.md",
+   "book/L22/v0.3/ch07.md",
+   "book/L23/v0.3/ch02.md"
+  ],
+  "chapter_exam_total": 55
+ },
+ {
+  "id": "L22-10-3",
+  "order": 27,
+  "title": "維度詛咒",
+  "kind": "考點",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "F11",
+   "L23-02-4"
+  ],
+  "covers": [],
+  "files": [
+   "book/L22/v0.3/ch10.md"
+  ],
+  "chapter_exam_total": 2
+ },
+ {
+  "id": "L22-08-1",
+  "order": 28,
+  "title": "分群（K-Means、階層式、DBSCAN）",
+  "kind": "考點",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "F11",
+   "L22-07-1",
+   "L23-04-1",
+   "L22-10-3"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch08.md",
+   "book/L22/v0.3/ch08.md",
+   "book/L23/v0.3/ch05.md"
+  ],
+  "chapter_exam_total": 82
+ },
+ {
+  "id": "L23-09-4",
+  "order": 29,
+  "title": "交叉驗證的選用",
+  "kind": "考點",
+  "need": [
+   "L21",
+   "L23"
+  ],
+  "prereqs": [
+   "F09",
+   "F20"
+  ],
+  "covers": [],
+  "files": [
+   "book/L23/v0.3/ch09.md"
+  ],
+  "chapter_exam_total": 29
+ },
+ {
+  "id": "L23-01-3",
+  "order": 30,
+  "title": "偏差與變異",
+  "kind": "考點",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "F08",
+   "L22-01-1",
+   "F20"
+  ],
+  "covers": [],
+  "files": [
+   "book/L23/v0.3/ch01.md"
+  ],
+  "chapter_exam_total": 11
+ },
+ {
+  "id": "F14",
+  "order": 31,
+  "title": "資料表、重複值與缺失值",
+  "kind": "地基",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "F04"
+  ],
+  "covers": [
+   "資料表的列、欄與主鍵",
+   "重複值與缺失值",
+   "缺失值 NaN"
+  ],
+  "files": [],
+  "chapter_exam_total": 0
+ },
+ {
+  "id": "F15",
+  "order": 32,
+  "title": "Python 基礎語法",
+  "kind": "地基",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [],
+  "covers": [
+   "Python 基本語法",
+   "Python 迴圈",
+   "Python 函式",
+   "Python 函式呼叫",
+   "函式與參數",
+   "串列的可變性",
+   "物件參照"
+  ],
+  "files": [],
+  "chapter_exam_total": 0
+ },
+ {
+  "id": "F16",
+  "order": 33,
+  "title": "Python 資料工具（pandas、matplotlib、scikit-learn）",
+  "kind": "地基",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "F14",
+   "F15"
+  ],
+  "covers": [
+   "DataFrame 與 Series",
+   "索引與布林篩選",
+   "scikit-learn 基本用法",
+   "scikit-learn 介面",
+   "scikit-learn 的 fit 與 coef_",
+   "matplotlib 的圖與座標軸",
+   "matplotlib 基本用法"
+  ],
+  "files": [],
+  "chapter_exam_total": 0
+ },
+ {
+  "id": "L23-01-1",
+  "order": 34,
+  "title": "損失函數（MSE、MAE、交叉熵）",
+  "kind": "考點",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "F02",
+   "F10",
+   "F19"
+  ],
+  "covers": [],
+  "files": [
+   "book/L23/v0.3/ch01.md"
+  ],
+  "chapter_exam_total": 11
+ },
+ {
+  "id": "L23-04-2",
+  "order": 35,
+  "title": "L1／L2 正則化（Lasso 與 Ridge）",
+  "kind": "考點",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "F02",
+   "F10",
+   "F20",
+   "L22-07-1",
+   "F16",
+   "L23-01-1"
+  ],
+  "covers": [],
+  "files": [
+   "book/L23/v0.3/ch04.md"
+  ],
+  "chapter_exam_total": 9
+ },
+ {
+  "id": "L23-10-2",
+  "order": 36,
+  "title": "過擬合與欠擬合",
+  "kind": "考點",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "F20",
+   "L23-01-3",
+   "L23-04-2"
+  ],
+  "covers": [],
+  "files": [
+   "book/L23/v0.3/ch10.md"
+  ],
+  "chapter_exam_total": 10
+ },
+ {
+  "id": "L23-10-1",
+  "order": 37,
+  "title": "超參數搜尋與巢狀交叉驗證",
+  "kind": "考點",
+  "need": [
+   "L21",
+   "L23"
+  ],
+  "prereqs": [
+   "F01",
+   "F19",
+   "L23-09-4",
+   "L23-10-2"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch08.md",
+   "book/L23/v0.3/ch10.md"
+  ],
+  "chapter_exam_total": 43
+ },
+ {
+  "id": "F23",
+  "order": 38,
+  "title": "時間序列入門",
+  "kind": "地基",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "F05"
+  ],
+  "covers": [
+   "時間序列的趨勢與季節性",
+   "趨勢與季節性",
+   "時間序列順序",
+   "自相關",
+   "差分",
+   "移動平均",
+   "時間戳記",
+   "時間戳記與取樣率",
+   "延遲到達"
+  ],
+  "files": [],
+  "chapter_exam_total": 0
+ },
+ {
+  "id": "L22-01-4",
+  "order": 39,
+  "title": "Pearson 與 Spearman 相關",
+  "kind": "考點",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "F05",
+   "F10",
+   "F06"
+  ],
+  "covers": [],
+  "files": [
+   "book/L22/v0.3/ch01.md"
+  ],
+  "chapter_exam_total": 7
+ },
+ {
+  "id": "L22-08-3",
+  "order": 40,
+  "title": "時序分析、ARIMA 與殘差診斷",
+  "kind": "考點",
+  "need": [
+   "L21",
+   "L22"
+  ],
+  "prereqs": [
+   "L22-01-1",
+   "F23",
+   "L22-01-4"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch08.md",
+   "book/L22/v0.3/ch08.md"
+  ],
+  "chapter_exam_total": 70
+ },
+ {
+  "id": "L23-07-1",
+  "order": 41,
+  "title": "前處理順序、fit／transform 與資料洩漏",
+  "kind": "考點",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "F20",
+   "F16"
+  ],
+  "covers": [],
+  "files": [
+   "book/L22/v0.3/ch07.md",
+   "book/L23/v0.3/ch07.md"
+  ],
+  "chapter_exam_total": 24
+ },
+ {
+  "id": "L23-09-1",
+  "order": 42,
+  "title": "混淆矩陣、精確率、召回率與 F1",
+  "kind": "考點",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "F01",
+   "F19"
+  ],
+  "covers": [],
+  "files": [
+   "book/L22/v0.3/ch11.md",
+   "book/L23/v0.3/ch09.md"
+  ],
+  "chapter_exam_total": 33
+ },
+ {
+  "id": "L22-08-4",
+  "order": 43,
+  "title": "資料不平衡、過採樣與合成資料",
+  "kind": "考點",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "F09",
+   "F11",
+   "F20",
+   "L23-07-1",
+   "L23-09-1"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch08.md",
+   "book/L22/v0.3/ch08.md"
+  ],
+  "chapter_exam_total": 70
+ },
+ {
+  "id": "L23-09-2",
+  "order": 44,
+  "title": "閾值、ROC 與 PR 曲線",
+  "kind": "考點",
+  "need": [
+   "L21",
+   "L23"
+  ],
+  "prereqs": [
+   "F19",
+   "L23-09-1",
+   "L22-08-4"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch08.md",
+   "book/L23/v0.3/ch09.md"
+  ],
+  "chapter_exam_total": 62
+ },
+ {
+  "id": "L21-01-1",
+  "order": 45,
+  "title": "文本表示法（One-Hot、TF-IDF、詞嵌入）",
+  "kind": "考點",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "F01",
+   "F11",
+   "L23-02-1"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch01.md"
+  ],
+  "chapter_exam_total": 21
+ },
+ {
+  "id": "L23-01-2",
+  "order": 46,
+  "title": "貝氏定理與單純貝氏",
+  "kind": "考點",
+  "need": [
+   "L21",
+   "L23"
+  ],
+  "prereqs": [
+   "F07"
+  ],
+  "covers": [],
+  "files": [
+   "book/L23/v0.3/ch01.md"
+  ],
+  "chapter_exam_total": 11
+ },
+ {
+  "id": "F13",
+  "order": 47,
+  "title": "導數、斜率與偏微分",
+  "kind": "地基",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "F05"
+  ],
+  "covers": [
+   "導數與斜率",
+   "偏微分",
+   "激活函數的圖形與導數"
+  ],
+  "files": [],
+  "chapter_exam_total": 0
+ },
+ {
+  "id": "F21",
+  "order": 48,
+  "title": "神經網路入門",
+  "kind": "地基",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "F10",
+   "F20",
+   "F12",
+   "F13"
+  ],
+  "covers": [
+   "神經網路基本結構",
+   "前向與反向傳播",
+   "連鎖律與反向傳播",
+   "Sigmoid 介於 0 到 1",
+   "模型參數與浮點精度",
+   "模型權重與浮點精度",
+   "epoch 與 iteration",
+   "批次大小",
+   "Softmax 溫度"
+  ],
+  "files": [],
+  "chapter_exam_total": 0
+ },
+ {
+  "id": "L23-03-4",
+  "order": 49,
+  "title": "激活函數（Sigmoid、Softmax、ReLU）與梯度消失、爆炸",
+  "kind": "考點",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "F13",
+   "F21"
+  ],
+  "covers": [],
+  "files": [
+   "book/L23/v0.3/ch03.md"
+  ],
+  "chapter_exam_total": 16
+ },
+ {
+  "id": "L21-01-2",
+  "order": 50,
+  "title": "N-gram 與 Word2Vec、GloVe",
+  "kind": "考點",
+  "need": [
+   "L21"
+  ],
+  "prereqs": [
+   "L21-01-1",
+   "L23-01-2",
+   "L23-03-4"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch01.md"
+  ],
+  "chapter_exam_total": 21
+ },
+ {
+  "id": "F22",
+  "order": 51,
+  "title": "文字資料與 Token",
+  "kind": "地基",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "F19"
+  ],
+  "covers": [
+   "斷詞",
+   "序列資料",
+   "序列資料的概念",
+   "關鍵字檢索",
+   "Token 計價",
+   "Token 與上下文視窗",
+   "文字偵測與辨識的差別",
+   "影像與文字的基本轉換"
+  ],
+  "files": [],
+  "chapter_exam_total": 0
+ },
+ {
+  "id": "L23-03-1",
+  "order": 52,
+  "title": "梯度下降三種變體與批次大小",
+  "kind": "考點",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "L23-01-3",
+   "L23-01-1",
+   "F13"
+  ],
+  "covers": [],
+  "files": [
+   "book/L22/v0.3/ch10.md",
+   "book/L23/v0.3/ch03.md"
+  ],
+  "chapter_exam_total": 18
+ },
+ {
+  "id": "L21-01-3",
+  "order": 53,
+  "title": "RNN、LSTM、GRU 與門控",
+  "kind": "考點",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "F21",
+   "L23-03-4",
+   "F22",
+   "L23-03-1"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch01.md",
+   "book/L23/v0.3/ch06.md"
+  ],
+  "chapter_exam_total": 53
+ },
+ {
+  "id": "L21-01-4",
+  "order": 54,
+  "title": "Transformer 與自注意力、多頭注意力",
+  "kind": "考點",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "L23-02-2",
+   "L23-03-4",
+   "L21-01-3"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch01.md",
+   "book/L23/v0.3/ch06.md"
+  ],
+  "chapter_exam_total": 53
+ },
+ {
+  "id": "L21-01-5",
+  "order": 55,
+  "title": "BERT、GPT、T5 的任務對位",
+  "kind": "考點",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "L23-04-1",
+   "L21-01-4"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch01.md"
+  ],
+  "chapter_exam_total": 21
+ },
+ {
+  "id": "L21-01-6",
+  "order": 56,
+  "title": "詞性標註、NER、槽位填充",
+  "kind": "考點",
+  "need": [
+   "L21"
+  ],
+  "prereqs": [
+   "F19",
+   "F22"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch01.md"
+  ],
+  "chapter_exam_total": 21
+ },
+ {
+  "id": "L21-01-7",
+  "order": 57,
+  "title": "NLP 評估指標（F1、BLEU、ROUGE、困惑度）",
+  "kind": "考點",
+  "need": [
+   "L21"
+  ],
+  "prereqs": [
+   "F02",
+   "L23-09-1",
+   "L21-01-2"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch01.md"
+  ],
+  "chapter_exam_total": 21
+ },
+ {
+  "id": "L21-02-1",
+  "order": 58,
+  "title": "CNN（卷積運算、池化、感受野、參數量）",
+  "kind": "考點",
+  "need": [
+   "L21",
+   "L23"
+  ],
+  "prereqs": [
+   "F01",
+   "F12",
+   "L23-02-2",
+   "F21"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch02.md",
+   "book/L23/v0.3/ch06.md"
+  ],
+  "chapter_exam_total": 46
+ },
+ {
+  "id": "L21-02-2",
+  "order": 59,
+  "title": "分類、偵測、分割的差異",
+  "kind": "考點",
+  "need": [
+   "L21"
+  ],
+  "prereqs": [
+   "F19",
+   "L23-04-1",
+   "L21-02-1"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch02.md"
+  ],
+  "chapter_exam_total": 14
+ },
+ {
+  "id": "L21-02-3",
+  "order": 60,
+  "title": "IoU 與 mAP",
+  "kind": "考點",
+  "need": [
+   "L21"
+  ],
+  "prereqs": [
+   "F03",
+   "L23-09-2"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch02.md"
+  ],
+  "chapter_exam_total": 14
+ },
+ {
+  "id": "F24",
+  "order": 61,
+  "title": "電腦、網路與 API",
+  "kind": "地基",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [],
+  "covers": [
+   "用戶端與伺服器架構",
+   "網路與 HTTP",
+   "API 呼叫",
+   "API 與請求回應",
+   "標準輸入輸出（stdio）",
+   "作業系統與虛擬化",
+   "工具呼叫的概念",
+   "佇列",
+   "生產者與消費者",
+   "負載平衡",
+   "單點故障",
+   "延遲與吞吐量",
+   "記憶體與磁碟 I/O"
+  ],
+  "files": [],
+  "chapter_exam_total": 0
+ },
+ {
+  "id": "F25",
+  "order": 62,
+  "title": "運算效能與硬體取捨",
+  "kind": "地基",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "F24"
+  ],
+  "covers": [
+   "準確度與延遲的取捨",
+   "記憶體與延遲的取捨",
+   "運算量隨序列長度平方成長",
+   "GPU 與批次處理",
+   "GPU 與節點通訊"
+  ],
+  "files": [],
+  "chapter_exam_total": 0
+ },
+ {
+  "id": "L21-02-4",
+  "order": 63,
+  "title": "偵測器選型（一階段、兩階段）",
+  "kind": "考點",
+  "need": [
+   "L21"
+  ],
+  "prereqs": [
+   "L21-02-2",
+   "F25"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch02.md"
+  ],
+  "chapter_exam_total": 14
+ },
+ {
+  "id": "L23-06-1",
+  "order": 64,
+  "title": "輸出層與損失函數配對",
+  "kind": "考點",
+  "need": [
+   "L21",
+   "L23"
+  ],
+  "prereqs": [
+   "F19",
+   "L23-01-1",
+   "L23-03-4"
+  ],
+  "covers": [],
+  "files": [
+   "book/L23/v0.3/ch06.md",
+   "book/L23/v0.3/ch08.md"
+  ],
+  "chapter_exam_total": 34
+ },
+ {
+  "id": "L21-02-5",
+  "order": 65,
+  "title": "CAM 可解釋性",
+  "kind": "考點",
+  "need": [
+   "L21"
+  ],
+  "prereqs": [
+   "L21-02-1",
+   "L23-06-1"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch02.md"
+  ],
+  "chapter_exam_total": 14
+ },
+ {
+  "id": "L21-02-6",
+  "order": 66,
+  "title": "ViT 與高解析度切塊",
+  "kind": "考點",
+  "need": [
+   "L21"
+  ],
+  "prereqs": [
+   "L21-01-4",
+   "F25"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch02.md"
+  ],
+  "chapter_exam_total": 14
+ },
+ {
+  "id": "L21-02-7",
+  "order": 67,
+  "title": "OCR 與文件理解流程",
+  "kind": "考點",
+  "need": [
+   "L21"
+  ],
+  "prereqs": [
+   "F22",
+   "L21-01-6"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch02.md"
+  ],
+  "chapter_exam_total": 14
+ },
+ {
+  "id": "L22-02-1",
+  "order": 68,
+  "title": "六種常見分佈",
+  "kind": "考點",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "F07",
+   "F04",
+   "F08"
+  ],
+  "covers": [],
+  "files": [
+   "book/L22/v0.3/ch02.md"
+  ],
+  "chapter_exam_total": 10
+ },
+ {
+  "id": "L21-03-1",
+  "order": 69,
+  "title": "GAN、VAE、擴散模型",
+  "kind": "考點",
+  "need": [
+   "L21"
+  ],
+  "prereqs": [
+   "L23-01-1",
+   "F21",
+   "L23-03-1",
+   "L22-02-1"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch03.md"
+  ],
+  "chapter_exam_total": 19
+ },
+ {
+  "id": "L21-03-2",
+  "order": 70,
+  "title": "大型語言模型與生成參數（溫度、Top-k、Top-p）",
+  "kind": "考點",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "F07",
+   "L23-03-4",
+   "L21-01-5"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch03.md"
+  ],
+  "chapter_exam_total": 19
+ },
+ {
+  "id": "L23-06-6",
+  "order": 71,
+  "title": "遷移學習與凍結層",
+  "kind": "考點",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "L23-04-1",
+   "L23-03-1"
+  ],
+  "covers": [],
+  "files": [
+   "book/L23/v0.3/ch06.md"
+  ],
+  "chapter_exam_total": 32
+ },
+ {
+  "id": "L21-03-3",
+  "order": 72,
+  "title": "RLHF 與 DPO",
+  "kind": "考點",
+  "need": [
+   "L21",
+   "L23"
+  ],
+  "prereqs": [
+   "L23-04-1",
+   "L23-02-3",
+   "L23-01-1",
+   "L21-03-2",
+   "L23-06-6"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch03.md",
+   "book/L23/v0.3/ch06.md"
+  ],
+  "chapter_exam_total": 51
+ },
+ {
+  "id": "F17",
+  "order": 73,
+  "title": "關聯式資料庫與 SQL",
+  "kind": "地基",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "F14"
+  ],
+  "covers": [
+   "關聯式資料庫與 SQL",
+   "主鍵與外鍵",
+   "彙總查詢",
+   "SQL 的 GROUP BY 與 JOIN",
+   "時間戳記與 join",
+   "綱要（Schema）",
+   "關聯式資料庫的限制",
+   "交易、提交與回滾",
+   "並行存取的衝突",
+   "資料庫交易日誌",
+   "全量與增量同步",
+   "查詢結果的敏感度",
+   "資料來源與目的端"
+  ],
+  "files": [],
+  "chapter_exam_total": 0
+ },
+ {
+  "id": "F18",
+  "order": 74,
+  "title": "結構化與半結構化資料（JSON、圖）",
+  "kind": "地基",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "F14"
+  ],
+  "covers": [
+   "結構化、半結構化、非結構化資料",
+   "JSON 格式",
+   "鍵值與 JSON 文件",
+   "節點與邊",
+   "實體與關係",
+   "主詞、謂詞、受詞"
+  ],
+  "files": [],
+  "chapter_exam_total": 0
+ },
+ {
+  "id": "L22-05-5",
+  "order": 75,
+  "title": "NoSQL 與向量資料庫",
+  "kind": "考點",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "L21-01-1",
+   "F17",
+   "F18"
+  ],
+  "covers": [],
+  "files": [
+   "book/L22/v0.3/ch05.md"
+  ],
+  "chapter_exam_total": 11
+ },
+ {
+  "id": "L21-03-4",
+  "order": 76,
+  "title": "RAG 與檢索調校、長上下文",
+  "kind": "考點",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "L23-02-1",
+   "L23-02-3",
+   "L21-01-1",
+   "F22",
+   "L21-03-2",
+   "L23-06-6",
+   "L22-05-5"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch03.md",
+   "book/L22/v0.3/ch12.md",
+   "book/L23/v0.3/ch06.md"
+  ],
+  "chapter_exam_total": 54
+ },
+ {
+  "id": "L21-03-5",
+  "order": 77,
+  "title": "LoRA 與 Prompt Tuning",
+  "kind": "考點",
+  "need": [
+   "L21",
+   "L23"
+  ],
+  "prereqs": [
+   "L23-02-3",
+   "L21-03-2",
+   "L23-06-6"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch03.md",
+   "book/L23/v0.3/ch06.md"
+  ],
+  "chapter_exam_total": 51
+ },
+ {
+  "id": "L21-03-6",
+  "order": 78,
+  "title": "AI Agent 與 ReAct",
+  "kind": "考點",
+  "need": [
+   "L21"
+  ],
+  "prereqs": [
+   "F24",
+   "L21-03-2"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch03.md"
+  ],
+  "chapter_exam_total": 19
+ },
+ {
+  "id": "L21-03-7",
+  "order": 79,
+  "title": "MCP 與 Agent Skills",
+  "kind": "考點",
+  "need": [
+   "L21"
+  ],
+  "prereqs": [
+   "F24",
+   "F18"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch03.md"
+  ],
+  "chapter_exam_total": 19
+ },
+ {
+  "id": "L21-03-8",
+  "order": 80,
+  "title": "KV 快取與 GQA",
+  "kind": "考點",
+  "need": [
+   "L21"
+  ],
+  "prereqs": [
+   "L21-01-4",
+   "F25"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch03.md"
+  ],
+  "chapter_exam_total": 19
+ },
+ {
+  "id": "L21-04-1",
+  "order": 81,
+  "title": "對比式學習與共享嵌入空間",
+  "kind": "考點",
+  "need": [
+   "L21"
+  ],
+  "prereqs": [
+   "F19",
+   "L23-02-1",
+   "L21-01-1"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch04.md"
+  ],
+  "chapter_exam_total": 9
+ },
+ {
+  "id": "L21-04-2",
+  "order": 82,
+  "title": "早期、中期、晚期融合",
+  "kind": "考點",
+  "need": [
+   "L21"
+  ],
+  "prereqs": [
+   "F11",
+   "F19",
+   "F21"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch04.md"
+  ],
+  "chapter_exam_total": 9
+ },
+ {
+  "id": "L21-04-3",
+  "order": 83,
+  "title": "編碼器選型與跨模態對齊",
+  "kind": "考點",
+  "need": [
+   "L21"
+  ],
+  "prereqs": [
+   "F23",
+   "L21-01-4",
+   "L21-02-1"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch04.md"
+  ],
+  "chapter_exam_total": 9
+ },
+ {
+  "id": "L21-04-4",
+  "order": 84,
+  "title": "模態缺失與失效處置",
+  "kind": "考點",
+  "need": [
+   "L21"
+  ],
+  "prereqs": [
+   "F20",
+   "L23-04-2",
+   "L21-04-2"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch04.md"
+  ],
+  "chapter_exam_total": 9
+ },
+ {
+  "id": "L21-09-1",
+  "order": 85,
+  "title": "推論型態（批次、線上、串流、邊緣）",
+  "kind": "考點",
+  "need": [
+   "L21"
+  ],
+  "prereqs": [
+   "F24"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch09.md"
+  ],
+  "chapter_exam_total": 26
+ },
+ {
+  "id": "F27",
+  "order": 86,
+  "title": "軟體開發與上線流程",
+  "kind": "地基",
+  "need": [
+   "L21"
+  ],
+  "prereqs": [
+   "F24"
+  ],
+  "covers": [
+   "版本控制",
+   "DevOps 與 CI/CD",
+   "版本與流量切換",
+   "回滾概念",
+   "敏捷與瀑布的差別"
+  ],
+  "files": [],
+  "chapter_exam_total": 0
+ },
+ {
+  "id": "L21-09-2",
+  "order": 87,
+  "title": "金絲雀、藍綠、影子部署",
+  "kind": "考點",
+  "need": [
+   "L21"
+  ],
+  "prereqs": [
+   "F24",
+   "F27"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch09.md"
+  ],
+  "chapter_exam_total": 26
+ },
+ {
+  "id": "L21-09-3",
+  "order": 88,
+  "title": "MLOps 與持續訓練",
+  "kind": "考點",
+  "need": [
+   "L21"
+  ],
+  "prereqs": [
+   "L23-09-4",
+   "F27"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch09.md"
+  ],
+  "chapter_exam_total": 26
+ },
+ {
+  "id": "L21-09-4",
+  "order": 89,
+  "title": "資料漂移與概念漂移",
+  "kind": "考點",
+  "need": [
+   "L21"
+  ],
+  "prereqs": [
+   "F05",
+   "F19",
+   "L22-02-1"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch09.md"
+  ],
+  "chapter_exam_total": 26
+ },
+ {
+  "id": "L21-09-5",
+  "order": 90,
+  "title": "微服務、容器與高可用",
+  "kind": "考點",
+  "need": [
+   "L21"
+  ],
+  "prereqs": [
+   "F24"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch09.md"
+  ],
+  "chapter_exam_total": 26
+ },
+ {
+  "id": "L23-01-5",
+  "order": 91,
+  "title": "KL 與 JS 散度",
+  "kind": "考點",
+  "need": [
+   "L21",
+   "L23"
+  ],
+  "prereqs": [
+   "F02",
+   "F08",
+   "L22-02-1"
+  ],
+  "covers": [],
+  "files": [
+   "book/L23/v0.3/ch01.md"
+  ],
+  "chapter_exam_total": 11
+ },
+ {
+  "id": "L23-10-4",
+  "order": 92,
+  "title": "模型壓縮（量化、剪枝、蒸餾）與推論最佳化",
+  "kind": "考點",
+  "need": [
+   "L21",
+   "L23"
+  ],
+  "prereqs": [
+   "F21",
+   "F25",
+   "L23-01-5"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch09.md",
+   "book/L23/v0.3/ch10.md"
+  ],
+  "chapter_exam_total": 36
+ },
+ {
+  "id": "F30",
+  "order": 93,
+  "title": "風險與內部控制",
+  "kind": "地基",
+  "need": [
+   "L21",
+   "L23"
+  ],
+  "prereqs": [],
+  "covers": [
+   "風險＝機率 × 衝擊",
+   "內部控制概念"
+  ],
+  "files": [],
+  "chapter_exam_total": 0
+ },
+ {
+  "id": "L21-07-1",
+  "order": 94,
+  "title": "風險四象限與應對策略",
+  "kind": "考點",
+  "need": [
+   "L21"
+  ],
+  "prereqs": [
+   "F30"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch07.md"
+  ],
+  "chapter_exam_total": 15
+ },
+ {
+  "id": "F32",
+  "order": 95,
+  "title": "個資、隱私與法規位階",
+  "kind": "地基",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [],
+  "covers": [
+   "個資的定義",
+   "個資定義",
+   "法律、命令、行政指導的位階",
+   "著作權與合理使用",
+   "直接與準識別欄位",
+   "資料泛化與遮蔽",
+   "隱私與準確度的取捨",
+   "代理變數"
+  ],
+  "files": [],
+  "chapter_exam_total": 0
+ },
+ {
+  "id": "L23-12-2",
+  "order": 96,
+  "title": "公平性指標",
+  "kind": "考點",
+  "need": [
+   "L21",
+   "L23"
+  ],
+  "prereqs": [
+   "F20",
+   "L23-09-1",
+   "L23-01-2"
+  ],
+  "covers": [],
+  "files": [
+   "book/L23/v0.3/ch12.md"
+  ],
+  "chapter_exam_total": 7
+ },
+ {
+  "id": "L21-07-2",
+  "order": 97,
+  "title": "負責任 AI 與公平性",
+  "kind": "考點",
+  "need": [
+   "L21"
+  ],
+  "prereqs": [
+   "L23-09-1",
+   "F32",
+   "L23-12-2"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch07.md"
+  ],
+  "chapter_exam_total": 15
+ },
+ {
+  "id": "L23-11-3",
+  "order": 98,
+  "title": "機器學習攻擊與防禦（對抗、投毒、反演、成員推論）",
+  "kind": "考點",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "F19",
+   "F20",
+   "L23-10-2",
+   "L23-03-1"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch07.md",
+   "book/L22/v0.3/ch13.md",
+   "book/L23/v0.3/ch11.md"
+  ],
+  "chapter_exam_total": 25
+ },
+ {
+  "id": "F31",
+  "order": 99,
+  "title": "資安基礎（CIA、加密、雜湊、最小權限）",
+  "kind": "地基",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [],
+  "covers": [
+   "CIA 三要素",
+   "公私鑰",
+   "公鑰與私鑰",
+   "明文與密文",
+   "雜湊",
+   "雜湊與相似度",
+   "對稱與非對稱加密",
+   "最小權限原則"
+  ],
+  "files": [],
+  "chapter_exam_total": 0
+ },
+ {
+  "id": "L23-11-1",
+  "order": 100,
+  "title": "加密、雜湊、數位簽章與同態加密",
+  "kind": "考點",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "F31"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch07.md",
+   "book/L22/v0.3/ch13.md",
+   "book/L23/v0.3/ch11.md"
+  ],
+  "chapter_exam_total": 25
+ },
+ {
+  "id": "L23-12-4",
+  "order": 101,
+  "title": "可解釋性工具（SHAP、LIME、PDP）",
+  "kind": "考點",
+  "need": [
+   "L21",
+   "L23"
+  ],
+  "prereqs": [
+   "F10"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch07.md",
+   "book/L23/v0.3/ch12.md"
+  ],
+  "chapter_exam_total": 22
+ },
+ {
+  "id": "L21-07-6",
+  "order": 102,
+  "title": "我國 AI 法規與風險分類",
+  "kind": "考點",
+  "need": [
+   "L21"
+  ],
+  "prereqs": [
+   "F32"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch07.md"
+  ],
+  "chapter_exam_total": 15
+ },
+ {
+  "id": "L21-07-7",
+  "order": 103,
+  "title": "生成式 AI 著作權",
+  "kind": "考點",
+  "need": [
+   "L21"
+  ],
+  "prereqs": [
+   "F19",
+   "F32"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch07.md"
+  ],
+  "chapter_exam_total": 15
+ },
+ {
+  "id": "F28",
+  "order": 104,
+  "title": "專案管理入門",
+  "kind": "地基",
+  "need": [
+   "L21"
+  ],
+  "prereqs": [],
+  "covers": [
+   "專案目標與利害關係人",
+   "專案範圍、時程、里程碑",
+   "專案階段與驗收",
+   "成功指標的設定",
+   "商業指標與模型指標的差別",
+   "委外與自建的概念",
+   "RACI 分工"
+  ],
+  "files": [],
+  "chapter_exam_total": 0
+ },
+ {
+  "id": "L22-04-1",
+  "order": 105,
+  "title": "資料品質六構面",
+  "kind": "考點",
+  "need": [
+   "L21",
+   "L22"
+  ],
+  "prereqs": [
+   "F14"
+  ],
+  "covers": [],
+  "files": [
+   "book/L22/v0.3/ch04.md"
+  ],
+  "chapter_exam_total": 9
+ },
+ {
+  "id": "L21-05-1",
+  "order": 106,
+  "title": "四層可行性評估",
+  "kind": "考點",
+  "need": [
+   "L21"
+  ],
+  "prereqs": [
+   "F28",
+   "L22-04-1"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch05.md"
+  ],
+  "chapter_exam_total": 11
+ },
+ {
+  "id": "F29",
+  "order": 107,
+  "title": "成本與現值",
+  "kind": "地基",
+  "need": [
+   "L21"
+  ],
+  "prereqs": [
+   "F01"
+  ],
+  "covers": [
+   "現值與折現",
+   "固定與變動成本"
+  ],
+  "files": [],
+  "chapter_exam_total": 0
+ },
+ {
+  "id": "L21-05-2",
+  "order": 108,
+  "title": "TCO、ROI、回收期、NPV",
+  "kind": "考點",
+  "need": [
+   "L21"
+  ],
+  "prereqs": [
+   "F01",
+   "F29"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch05.md"
+  ],
+  "chapter_exam_total": 11
+ },
+ {
+  "id": "L22-02-2",
+  "order": 109,
+  "title": "常態分佈與 Z 分數",
+  "kind": "考點",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "F05",
+   "L22-01-1"
+  ],
+  "covers": [],
+  "files": [
+   "book/L22/v0.3/ch02.md"
+  ],
+  "chapter_exam_total": 10
+ },
+ {
+  "id": "L22-02-4",
+  "order": 110,
+  "title": "中央極限定理",
+  "kind": "考點",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "F09",
+   "L22-02-2"
+  ],
+  "covers": [],
+  "files": [
+   "book/L22/v0.3/ch02.md"
+  ],
+  "chapter_exam_total": 10
+ },
+ {
+  "id": "L22-03-1",
+  "order": 111,
+  "title": "檢定五步驟與 p 值",
+  "kind": "考點",
+  "need": [
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "F07",
+   "L22-02-2",
+   "L22-02-4"
+  ],
+  "covers": [],
+  "files": [
+   "book/L22/v0.3/ch03.md"
+  ],
+  "chapter_exam_total": 17
+ },
+ {
+  "id": "L21-05-3",
+  "order": 112,
+  "title": "效能評估與比較實驗",
+  "kind": "考點",
+  "need": [
+   "L21"
+  ],
+  "prereqs": [
+   "F19",
+   "L23-09-1",
+   "L22-03-1"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch05.md"
+  ],
+  "chapter_exam_total": 11
+ },
+ {
+  "id": "L21-05-4",
+  "order": 113,
+  "title": "LLM 使用成本估算",
+  "kind": "考點",
+  "need": [
+   "L21"
+  ],
+  "prereqs": [
+   "F01",
+   "F22",
+   "L21-03-2"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch05.md"
+  ],
+  "chapter_exam_total": 11
+ },
+ {
+  "id": "L21-05-5",
+  "order": 114,
+  "title": "POC、試點到正式上線",
+  "kind": "考點",
+  "need": [
+   "L21"
+  ],
+  "prereqs": [
+   "F28"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch05.md"
+  ],
+  "chapter_exam_total": 11
+ },
+ {
+  "id": "L21-06-1",
+  "order": 115,
+  "title": "WBS、甘特圖、Sprint",
+  "kind": "考點",
+  "need": [
+   "L21"
+  ],
+  "prereqs": [
+   "F27",
+   "F28"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch06.md"
+  ],
+  "chapter_exam_total": 2
+ },
+ {
+  "id": "L21-06-2",
+  "order": 116,
+  "title": "需求轉譯為機器學習問題",
+  "kind": "考點",
+  "need": [
+   "L21"
+  ],
+  "prereqs": [
+   "F19",
+   "L23-04-1",
+   "L23-07-1"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch06.md"
+  ],
+  "chapter_exam_total": 2
+ },
+ {
+  "id": "L21-06-3",
+  "order": 117,
+  "title": "四層 KPI 與護欄指標",
+  "kind": "考點",
+  "need": [
+   "L21"
+  ],
+  "prereqs": [
+   "L23-09-1",
+   "F28"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch06.md"
+  ],
+  "chapter_exam_total": 2
+ },
+ {
+  "id": "L21-06-4",
+  "order": 118,
+  "title": "導入方式與角色分工",
+  "kind": "考點",
+  "need": [
+   "L21"
+  ],
+  "prereqs": [
+   "F28",
+   "L21-05-2"
+  ],
+  "covers": [],
+  "files": [
+   "book/L21/v0.3/ch06.md"
+  ],
+  "chapter_exam_total": 2
+ },
+ {
+  "id": "L22-01-3",
+  "order": 119,
+  "title": "偏態與峰態",
+  "kind": "考點",
+  "need": [
+   "L22"
+  ],
+  "prereqs": [
+   "F05",
+   "L22-01-1"
+  ],
+  "covers": [],
+  "files": [
+   "book/L22/v0.3/ch01.md"
+  ],
+  "chapter_exam_total": 7
+ },
+ {
+  "id": "L22-01-5",
+  "order": 120,
+  "title": "pandas 摘要統計",
+  "kind": "考點",
+  "need": [
+   "L22"
+  ],
+  "prereqs": [
+   "F14",
+   "F15",
+   "F16"
+  ],
+  "covers": [],
+  "files": [
+   "book/L22/v0.3/ch01.md"
+  ],
+  "chapter_exam_total": 7
+ },
+ {
+  "id": "L22-02-3",
+  "order": 121,
+  "title": "PDF、PMF、CDF",
+  "kind": "考點",
+  "need": [
+   "L22"
+  ],
+  "prereqs": [
+   "F04",
+   "F05"
+  ],
+  "covers": [],
+  "files": [
+   "book/L22/v0.3/ch02.md"
+  ],
+  "chapter_exam_total": 10
+ },
+ {
+  "id": "L22-02-5",
+  "order": 122,
+  "title": "scipy.stats 函式",
+  "kind": "考點",
+  "need": [
+   "L22"
+  ],
+  "prereqs": [
+   "F15",
+   "L22-02-3"
+  ],
+  "covers": [],
+  "files": [
+   "book/L22/v0.3/ch02.md"
+  ],
+  "chapter_exam_total": 10
+ },
+ {
+  "id": "L22-03-2",
+  "order": 123,
+  "title": "型一、型二錯誤與檢定力",
+  "kind": "考點",
+  "need": [
+   "L22"
+  ],
+  "prereqs": [
+   "F07",
+   "F09",
+   "L22-03-1"
+  ],
+  "covers": [],
+  "files": [
+   "book/L22/v0.3/ch03.md"
+  ],
+  "chapter_exam_total": 17
+ },
+ {
+  "id": "L22-03-3",
+  "order": 124,
+  "title": "t、Z、卡方、ANOVA 的選用",
+  "kind": "考點",
+  "need": [
+   "L22"
+  ],
+  "prereqs": [
+   "F04",
+   "F09",
+   "L22-01-1"
+  ],
+  "covers": [],
+  "files": [
+   "book/L22/v0.3/ch03.md"
+  ],
+  "chapter_exam_total": 17
+ },
+ {
+  "id": "L22-03-4",
+  "order": 125,
+  "title": "多重檢定與資料捕撈",
+  "kind": "考點",
+  "need": [
+   "L22"
+  ],
+  "prereqs": [
+   "F07",
+   "L22-03-1"
+  ],
+  "covers": [],
+  "files": [
+   "book/L22/v0.3/ch03.md"
+  ],
+  "chapter_exam_total": 17
+ },
+ {
+  "id": "L22-03-5",
+  "order": 126,
+  "title": "不劣性檢定與抽樣設計",
+  "kind": "考點",
+  "need": [
+   "L22"
+  ],
+  "prereqs": [
+   "F09",
+   "L22-03-1"
+  ],
+  "covers": [],
+  "files": [
+   "book/L22/v0.3/ch03.md"
+  ],
+  "chapter_exam_total": 17
+ },
+ {
+  "id": "L22-05-1",
+  "order": 127,
+  "title": "倉儲、資料湖、湖倉一體",
+  "kind": "考點",
+  "need": [
+   "L22"
+  ],
+  "prereqs": [
+   "F17",
+   "F18"
+  ],
+  "covers": [],
+  "files": [
+   "book/L22/v0.3/ch05.md"
+  ],
+  "chapter_exam_total": 11
+ },
+ {
+  "id": "L22-04-3",
+  "order": 128,
+  "title": "ETL 與 ELT",
+  "kind": "考點",
+  "need": [
+   "L22"
+  ],
+  "prereqs": [
+   "F17",
+   "L22-05-1"
+  ],
+  "covers": [],
+  "files": [
+   "book/L22/v0.3/ch04.md"
+  ],
+  "chapter_exam_total": 9
+ },
+ {
+  "id": "L22-04-5",
+  "order": 129,
+  "title": "Python 可變預設引數",
+  "kind": "考點",
+  "need": [
+   "L22"
+  ],
+  "prereqs": [
+   "F15"
+  ],
+  "covers": [],
+  "files": [
+   "book/L22/v0.3/ch04.md"
+  ],
+  "chapter_exam_total": 9
+ },
+ {
+  "id": "L22-05-2",
+  "order": 130,
+  "title": "OLTP、OLAP 與星狀綱要",
+  "kind": "考點",
+  "need": [
+   "L22"
+  ],
+  "prereqs": [
+   "F17"
+  ],
+  "covers": [],
+  "files": [
+   "book/L22/v0.3/ch05.md"
+  ],
+  "chapter_exam_total": 11
+ },
+ {
+  "id": "L22-05-3",
+  "order": 131,
+  "title": "ACID",
+  "kind": "考點",
+  "need": [
+   "L22"
+  ],
+  "prereqs": [
+   "F17"
+  ],
+  "covers": [],
+  "files": [
+   "book/L22/v0.3/ch05.md"
+  ],
+  "chapter_exam_total": 11
+ },
+ {
+  "id": "F26",
+  "order": 132,
+  "title": "分散式系統入門",
+  "kind": "地基",
+  "need": [
+   "L22"
+  ],
+  "prereqs": [
+   "F24"
+  ],
+  "covers": [
+   "分散式運算概念",
+   "分散式節點",
+   "分散式節點與副本",
+   "網路分割",
+   "分割區與 join",
+   "分割區與順序性",
+   "Map 與 Reduce",
+   "DAG 的概念",
+   "平均值聚合"
+  ],
+  "files": [],
+  "chapter_exam_total": 0
+ },
+ {
+  "id": "L22-05-4",
+  "order": 133,
+  "title": "CAP 與最終一致性",
+  "kind": "考點",
+  "need": [
+   "L22"
+  ],
+  "prereqs": [
+   "L22-05-3",
+   "F26"
+  ],
+  "covers": [],
+  "files": [
+   "book/L22/v0.3/ch05.md"
+  ],
+  "chapter_exam_total": 11
+ },
+ {
+  "id": "L22-05-6",
+  "order": 134,
+  "title": "知識圖譜與 RDF",
+  "kind": "考點",
+  "need": [
+   "L22"
+  ],
+  "prereqs": [
+   "F18"
+  ],
+  "covers": [],
+  "files": [
+   "book/L22/v0.3/ch05.md"
+  ],
+  "chapter_exam_total": 11
+ },
+ {
+  "id": "L22-06-1",
+  "order": 135,
+  "title": "Hadoop 與 Spark",
+  "kind": "考點",
+  "need": [
+   "L22"
+  ],
+  "prereqs": [
+   "F24",
+   "F26"
+  ],
+  "covers": [],
+  "files": [
+   "book/L22/v0.3/ch06.md"
+  ],
+  "chapter_exam_total": 20
+ },
+ {
+  "id": "L22-06-2",
+  "order": 136,
+  "title": "Spark 惰性求值與 Shuffle",
+  "kind": "考點",
+  "need": [
+   "L22"
+  ],
+  "prereqs": [
+   "F15",
+   "F26"
+  ],
+  "covers": [],
+  "files": [
+   "book/L22/v0.3/ch06.md"
+  ],
+  "chapter_exam_total": 20
+ },
+ {
+  "id": "L22-06-3",
+  "order": 137,
+  "title": "Kafka 與事件串流",
+  "kind": "考點",
+  "need": [
+   "L22"
+  ],
+  "prereqs": [
+   "F24",
+   "F26"
+  ],
+  "covers": [],
+  "files": [
+   "book/L22/v0.3/ch06.md"
+  ],
+  "chapter_exam_total": 20
+ },
+ {
+  "id": "L22-06-4",
+  "order": 138,
+  "title": "事件時間、視窗與水位線",
+  "kind": "考點",
+  "need": [
+   "L22"
+  ],
+  "prereqs": [
+   "F23"
+  ],
+  "covers": [],
+  "files": [
+   "book/L22/v0.3/ch06.md"
+  ],
+  "chapter_exam_total": 20
+ },
+ {
+  "id": "L22-06-5",
+  "order": 139,
+  "title": "CDC",
+  "kind": "考點",
+  "need": [
+   "L22"
+  ],
+  "prereqs": [
+   "F17",
+   "L22-04-3"
+  ],
+  "covers": [],
+  "files": [
+   "book/L22/v0.3/ch06.md"
+  ],
+  "chapter_exam_total": 20
+ },
+ {
+  "id": "L22-06-6",
+  "order": 140,
+  "title": "pandas 資料處理",
+  "kind": "考點",
+  "need": [
+   "L22"
+  ],
+  "prereqs": [
+   "F15",
+   "F16",
+   "F17"
+  ],
+  "covers": [],
+  "files": [
+   "book/L22/v0.3/ch06.md"
+  ],
+  "chapter_exam_total": 20
+ },
+ {
+  "id": "L22-07-2",
+  "order": 141,
+  "title": "對數與 Box-Cox 轉換",
+  "kind": "考點",
+  "need": [
+   "L22"
+  ],
+  "prereqs": [
+   "F02",
+   "F10",
+   "L22-01-3"
+  ],
+  "covers": [],
+  "files": [
+   "book/L22/v0.3/ch07.md"
+  ],
+  "chapter_exam_total": 14
+ },
+ {
+  "id": "L22-07-4",
+  "order": 142,
+  "title": "LDA 與特徵選擇",
+  "kind": "考點",
+  "need": [
+   "L22"
+  ],
+  "prereqs": [
+   "F10",
+   "L23-04-1",
+   "L23-04-2"
+  ],
+  "covers": [],
+  "files": [
+   "book/L22/v0.3/ch07.md"
+  ],
+  "chapter_exam_total": 14
+ },
+ {
+  "id": "L22-08-2",
+  "order": 143,
+  "title": "關聯規則與 Apriori",
+  "kind": "考點",
+  "need": [
+   "L22"
+  ],
+  "prereqs": [
+   "F01",
+   "F03",
+   "F07"
+  ],
+  "covers": [],
+  "files": [
+   "book/L22/v0.3/ch08.md"
+  ],
+  "chapter_exam_total": 37
+ },
+ {
+  "id": "L22-08-5",
+  "order": 144,
+  "title": "異常偵測",
+  "kind": "考點",
+  "need": [
+   "L22"
+  ],
+  "prereqs": [
+   "L22-01-2",
+   "L23-05-1",
+   "L22-02-2"
+  ],
+  "covers": [],
+  "files": [
+   "book/L22/v0.3/ch08.md"
+  ],
+  "chapter_exam_total": 37
+ },
+ {
+  "id": "L23-09-3",
+  "order": 145,
+  "title": "迴歸指標（RMSE、MAE、MAPE、R²）",
+  "kind": "考點",
+  "need": [
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "F01",
+   "F02",
+   "F10",
+   "L22-01-1"
+  ],
+  "covers": [],
+  "files": [
+   "book/L22/v0.3/ch08.md",
+   "book/L23/v0.3/ch09.md"
+  ],
+  "chapter_exam_total": 66
+ },
+ {
+  "id": "L22-09-1",
+  "order": 146,
+  "title": "圖表選型",
+  "kind": "考點",
+  "need": [
+   "L22"
+  ],
+  "prereqs": [
+   "F04",
+   "F05"
+  ],
+  "covers": [],
+  "files": [
+   "book/L22/v0.3/ch09.md"
+  ],
+  "chapter_exam_total": 10
+ },
+ {
+  "id": "L22-09-2",
+  "order": 147,
+  "title": "視覺化誠信與 Tufte 原則",
+  "kind": "考點",
+  "need": [
+   "L22"
+  ],
+  "prereqs": [
+   "F05",
+   "L22-09-1"
+  ],
+  "covers": [],
+  "files": [
+   "book/L22/v0.3/ch09.md"
+  ],
+  "chapter_exam_total": 10
+ },
+ {
+  "id": "L22-09-3",
+  "order": 148,
+  "title": "大規模視覺化",
+  "kind": "考點",
+  "need": [
+   "L22"
+  ],
+  "prereqs": [
+   "F05",
+   "F09"
+  ],
+  "covers": [],
+  "files": [
+   "book/L22/v0.3/ch09.md"
+  ],
+  "chapter_exam_total": 10
+ },
+ {
+  "id": "L22-09-4",
+  "order": 149,
+  "title": "pandas 與 seaborn 繪圖",
+  "kind": "考點",
+  "need": [
+   "L22"
+  ],
+  "prereqs": [
+   "L22-01-2",
+   "F16",
+   "L22-06-6"
+  ],
+  "covers": [],
+  "files": [
+   "book/L22/v0.3/ch09.md"
+  ],
+  "chapter_exam_total": 10
+ },
+ {
+  "id": "L22-10-1",
+  "order": 150,
+  "title": "5V 對機器學習的衝擊",
+  "kind": "考點",
+  "need": [
+   "L22"
+  ],
+  "prereqs": [
+   "F04",
+   "L22-06-4"
+  ],
+  "covers": [],
+  "files": [
+   "book/L22/v0.3/ch10.md"
+  ],
+  "chapter_exam_total": 2
+ },
+ {
+  "id": "L22-10-2",
+  "order": 151,
+  "title": "資料平行與模型平行",
+  "kind": "考點",
+  "need": [
+   "L22"
+  ],
+  "prereqs": [
+   "F21",
+   "L23-03-1",
+   "F25"
+  ],
+  "covers": [],
+  "files": [
+   "book/L22/v0.3/ch10.md"
+  ],
+  "chapter_exam_total": 2
+ },
+ {
+  "id": "L22-11-1",
+  "order": 152,
+  "title": "時間點正確性",
+  "kind": "考點",
+  "need": [
+   "L22"
+  ],
+  "prereqs": [
+   "F19",
+   "L23-07-1",
+   "F17"
+  ],
+  "covers": [],
+  "files": [
+   "book/L22/v0.3/ch11.md"
+  ],
+  "chapter_exam_total": 4
+ },
+ {
+  "id": "L22-11-3",
+  "order": 153,
+  "title": "推薦系統曝光偏差",
+  "kind": "考點",
+  "need": [
+   "L22"
+  ],
+  "prereqs": [
+   "F01",
+   "F09",
+   "F19"
+  ],
+  "covers": [],
+  "files": [
+   "book/L22/v0.3/ch11.md"
+  ],
+  "chapter_exam_total": 4
+ },
+ {
+  "id": "L22-12-1",
+  "order": 154,
+  "title": "語料去重、過濾、去毒",
+  "kind": "考點",
+  "need": [
+   "L22"
+  ],
+  "prereqs": [
+   "L21-03-2",
+   "F31",
+   "L22-04-1"
+  ],
+  "covers": [],
+  "files": [
+   "book/L22/v0.3/ch12.md"
+  ],
+  "chapter_exam_total": 3
+ },
+ {
+  "id": "L22-12-2",
+  "order": 155,
+  "title": "合成資料的品質把關",
+  "kind": "考點",
+  "need": [
+   "L22"
+  ],
+  "prereqs": [
+   "F09",
+   "L22-02-1",
+   "L21-03-2"
+  ],
+  "covers": [],
+  "files": [
+   "book/L22/v0.3/ch12.md"
+  ],
+  "chapter_exam_total": 3
+ },
+ {
+  "id": "L22-13-1",
+  "order": 156,
+  "title": "去識別化與 k-匿名",
+  "kind": "考點",
+  "need": [
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "F32"
+  ],
+  "covers": [],
+  "files": [
+   "book/L22/v0.3/ch13.md"
+  ],
+  "chapter_exam_total": 6
+ },
+ {
+  "id": "L22-13-2",
+  "order": 157,
+  "title": "差分隱私",
+  "kind": "考點",
+  "need": [
+   "L22",
+   "L23"
+  ],
+  "prereqs": [
+   "F08",
+   "L22-02-1",
+   "F17",
+   "F32"
+  ],
+  "covers": [],
+  "files": [
+   "book/L22/v0.3/ch13.md"
+  ],
+  "chapter_exam_total": 6
+ },
+ {
+  "id": "L22-13-3",
+  "order": 158,
+  "title": "聯邦學習",
+  "kind": "考點",
+  "need": [
+   "L22"
+  ],
+  "prereqs": [
+   "L23-03-1",
+   "F26"
+  ],
+  "covers": [],
+  "files": [
+   "book/L22/v0.3/ch13.md"
+  ],
+  "chapter_exam_total": 6
+ },
+ {
+  "id": "L23-01-4",
+  "order": 159,
+  "title": "蒙地卡羅方法",
+  "kind": "考點",
+  "need": [
+   "L23"
+  ],
+  "prereqs": [
+   "F08",
+   "F09"
+  ],
+  "covers": [],
+  "files": [
+   "book/L23/v0.3/ch01.md"
+  ],
+  "chapter_exam_total": 11
+ },
+ {
+  "id": "L23-02-5",
+  "order": 160,
+  "title": "NMF 與 LSA",
+  "kind": "考點",
+  "need": [
+   "L23"
+  ],
+  "prereqs": [
+   "F12",
+   "L23-02-3"
+  ],
+  "covers": [],
+  "files": [
+   "book/L23/v0.3/ch02.md"
+  ],
+  "chapter_exam_total": 8
+ },
+ {
+  "id": "L23-03-2",
+  "order": 161,
+  "title": "Momentum、RMSProp、Adam",
+  "kind": "考點",
+  "need": [
+   "L23"
+  ],
+  "prereqs": [
+   "F23",
+   "L23-03-1"
+  ],
+  "covers": [],
+  "files": [
+   "book/L23/v0.3/ch03.md"
+  ],
+  "chapter_exam_total": 16
+ },
+ {
+  "id": "L23-03-3",
+  "order": 162,
+  "title": "學習率與排程",
+  "kind": "考點",
+  "need": [
+   "L23"
+  ],
+  "prereqs": [
+   "F20",
+   "F21",
+   "L23-03-1"
+  ],
+  "covers": [],
+  "files": [
+   "book/L23/v0.3/ch03.md"
+  ],
+  "chapter_exam_total": 16
+ },
+ {
+  "id": "L23-03-5",
+  "order": 163,
+  "title": "PyTorch 訓練迴圈",
+  "kind": "考點",
+  "need": [
+   "L23"
+  ],
+  "prereqs": [
+   "F15",
+   "F21",
+   "L23-03-2"
+  ],
+  "covers": [],
+  "files": [
+   "book/L23/v0.3/ch03.md"
+  ],
+  "chapter_exam_total": 16
+ },
+ {
+  "id": "L23-04-3",
+  "order": 164,
+  "title": "MLE 與 MAP",
+  "kind": "考點",
+  "need": [
+   "L23"
+  ],
+  "prereqs": [
+   "F02",
+   "L23-01-2",
+   "L22-02-1"
+  ],
+  "covers": [],
+  "files": [
+   "book/L23/v0.3/ch04.md"
+  ],
+  "chapter_exam_total": 9
+ },
+ {
+  "id": "L23-05-2",
+  "order": 165,
+  "title": "Bagging 與隨機森林",
+  "kind": "考點",
+  "need": [
+   "L23"
+  ],
+  "prereqs": [
+   "F09",
+   "L23-05-1",
+   "L23-01-3"
+  ],
+  "covers": [],
+  "files": [
+   "book/L23/v0.3/ch05.md"
+  ],
+  "chapter_exam_total": 12
+ },
+ {
+  "id": "L23-05-3",
+  "order": 166,
+  "title": "Boosting 與 XGBoost",
+  "kind": "考點",
+  "need": [
+   "L23"
+  ],
+  "prereqs": [
+   "F10",
+   "L23-05-1",
+   "L23-04-2",
+   "L23-03-1"
+  ],
+  "covers": [],
+  "files": [
+   "book/L23/v0.3/ch05.md"
+  ],
+  "chapter_exam_total": 12
+ },
+ {
+  "id": "L23-05-4",
+  "order": 167,
+  "title": "SVM 與 KNN",
+  "kind": "考點",
+  "need": [
+   "L23"
+  ],
+  "prereqs": [
+   "F11",
+   "L22-07-1",
+   "L23-02-1"
+  ],
+  "covers": [],
+  "files": [
+   "book/L23/v0.3/ch05.md"
+  ],
+  "chapter_exam_total": 12
+ },
+ {
+  "id": "L23-05-6",
+  "order": 168,
+  "title": "信用評分卡",
+  "kind": "考點",
+  "need": [
+   "L23"
+  ],
+  "prereqs": [
+   "F02",
+   "F05",
+   "F10"
+  ],
+  "covers": [],
+  "files": [
+   "book/L23/v0.3/ch05.md"
+  ],
+  "chapter_exam_total": 12
+ },
+ {
+  "id": "L23-06-3",
+  "order": 169,
+  "title": "經典 CNN（VGG、ResNet、GoogLeNet）",
+  "kind": "考點",
+  "need": [
+   "L23"
+  ],
+  "prereqs": [
+   "L23-03-4",
+   "L21-02-1"
+  ],
+  "covers": [],
+  "files": [
+   "book/L23/v0.3/ch06.md"
+  ],
+  "chapter_exam_total": 32
+ },
+ {
+  "id": "L23-07-4",
+  "order": 170,
+  "title": "資料增強",
+  "kind": "考點",
+  "need": [
+   "L23"
+  ],
+  "prereqs": [
+   "F19",
+   "L23-10-2",
+   "F22"
+  ],
+  "covers": [],
+  "files": [
+   "book/L23/v0.3/ch07.md"
+  ],
+  "chapter_exam_total": 10
+ },
+ {
+  "id": "L23-07-5",
+  "order": 171,
+  "title": "滯後特徵與滑動窗口",
+  "kind": "考點",
+  "need": [
+   "L23"
+  ],
+  "prereqs": [
+   "F23",
+   "L23-07-1"
+  ],
+  "covers": [],
+  "files": [
+   "book/L23/v0.3/ch07.md"
+  ],
+  "chapter_exam_total": 10
+ },
+ {
+  "id": "L23-08-3",
+  "order": 172,
+  "title": "AutoML",
+  "kind": "考點",
+  "need": [
+   "L23"
+  ],
+  "prereqs": [
+   "F19",
+   "L23-09-4",
+   "L23-10-1"
+  ],
+  "covers": [],
+  "files": [
+   "book/L23/v0.3/ch08.md"
+  ],
+  "chapter_exam_total": 2
+ },
+ {
+  "id": "L23-09-5",
+  "order": 173,
+  "title": "資料洩漏與分布轉移",
+  "kind": "考點",
+  "need": [
+   "L23"
+  ],
+  "prereqs": [
+   "F09",
+   "L23-07-1",
+   "L22-02-1"
+  ],
+  "covers": [],
+  "files": [
+   "book/L23/v0.3/ch09.md"
+  ],
+  "chapter_exam_total": 29
+ },
+ {
+  "id": "L23-09-6",
+  "order": 174,
+  "title": "學習曲線與 cross_val_score",
+  "kind": "考點",
+  "need": [
+   "L23"
+  ],
+  "prereqs": [
+   "L23-01-3",
+   "F16"
+  ],
+  "covers": [],
+  "files": [
+   "book/L23/v0.3/ch09.md"
+  ],
+  "chapter_exam_total": 29
+ },
+ {
+  "id": "L23-10-3",
+  "order": 175,
+  "title": "早停",
+  "kind": "考點",
+  "need": [
+   "L23"
+  ],
+  "prereqs": [
+   "F20",
+   "L23-03-1"
+  ],
+  "covers": [],
+  "files": [
+   "book/L23/v0.3/ch10.md"
+  ],
+  "chapter_exam_total": 10
+ },
+ {
+  "id": "L23-11-2",
+  "order": 176,
+  "title": "隱私影響評估與再識別",
+  "kind": "考點",
+  "need": [
+   "L23"
+  ],
+  "prereqs": [
+   "F30",
+   "F32",
+   "L22-13-1"
+  ],
+  "covers": [],
+  "files": [
+   "book/L23/v0.3/ch11.md"
+  ],
+  "chapter_exam_total": 4
+ },
+ {
+  "id": "L23-11-4",
+  "order": 177,
+  "title": "提示注入與護欄",
+  "kind": "考點",
+  "need": [
+   "L23"
+  ],
+  "prereqs": [
+   "L21-03-2",
+   "L21-03-4",
+   "F31"
+  ],
+  "covers": [],
+  "files": [
+   "book/L23/v0.3/ch11.md"
+  ],
+  "chapter_exam_total": 4
+ },
+ {
+  "id": "L23-11-5",
+  "order": 178,
+  "title": "DP-SGD",
+  "kind": "考點",
+  "need": [
+   "L23"
+  ],
+  "prereqs": [
+   "F08",
+   "L23-03-1",
+   "L22-13-2"
+  ],
+  "covers": [],
+  "files": [
+   "book/L23/v0.3/ch11.md"
+  ],
+  "chapter_exam_total": 4
+ },
+ {
+  "id": "L23-12-1",
+  "order": 179,
+  "title": "偏誤來源與代理變數",
+  "kind": "考點",
+  "need": [
+   "L23"
+  ],
+  "prereqs": [
+   "F09",
+   "F19",
+   "L22-01-4"
+  ],
+  "covers": [],
+  "files": [
+   "book/L23/v0.3/ch12.md"
+  ],
+  "chapter_exam_total": 7
+ },
+ {
+  "id": "L23-12-3",
+  "order": 180,
+  "title": "三個介入點",
+  "kind": "考點",
+  "need": [
+   "L23"
+  ],
+  "prereqs": [
+   "F19",
+   "F20",
+   "L23-01-1",
+   "L23-09-2"
+  ],
+  "covers": [],
+  "files": [
+   "book/L23/v0.3/ch12.md"
+  ],
+  "chapter_exam_total": 7
+ },
+ {
+  "id": "L23-12-5",
+  "order": 181,
+  "title": "小樣本群體的信賴區間",
+  "kind": "考點",
+  "need": [
+   "L23"
+  ],
+  "prereqs": [
+   "F01",
+   "L22-02-4",
+   "L22-03-1"
+  ],
+  "covers": [],
+  "files": [
+   "book/L23/v0.3/ch12.md"
+  ],
+  "chapter_exam_total": 7
+ }
+]
