@@ -6,7 +6,8 @@ for s in (sys.stdin, sys.stdout, sys.stderr):
     s.reconfigure(encoding="utf-8")
 ROOT = Path(__file__).resolve().parents[3]
 BASE = Path(os.environ.get("IPAS_TRAIN_DIR", ROOT / "尚未整理" / "訓練"))
-STATE, LOGS = BASE / "進度.json", BASE / "紀錄"
+MINE = BASE / "個人進度"  # 獨立的私人 git repo，主專案不追蹤
+STATE, LOGS = MINE / "進度.json", MINE / "紀錄"
 LAYERS = {1: "概述", 2: "比喻", 3: "架構", 4: "應用"}
 GAPS = [1, 3, 7, 14, 30, 60]  # 複習間隔（天）
 PASS = 2
@@ -18,6 +19,7 @@ state = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {"t
 
 
 def save():
+    MINE.mkdir(parents=True, exist_ok=True)
     tmp = STATE.with_suffix(".tmp")
     tmp.write_text(json.dumps(state, ensure_ascii=False, indent=1), encoding="utf-8")
     tmp.replace(STATE)
